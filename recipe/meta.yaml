@@ -3,7 +3,7 @@
 
 package:
   name: r-ordpens
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e11a0f9ef67d673ec99b449fb93e617e733f6f61f3ff9cb00fc70bf2b36867a0
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
